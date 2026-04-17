@@ -1,16 +1,19 @@
-## Hi there 👋
+¡Hola! 👋
+Soy estudiante de Ingeniería Informática, con una base sólida en desarrollo de software y tecnologías de la información. 
+Me interesa especialmente el desarrollo backend y la resolución de problemas mediante algoritmos.
 
-<!--
-**primarcaghust/primarcaghust** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cuento con conocimientos en:
 
-Here are some ideas to get you started:
+Estructuras de datos y algoritmos
+Java
+Inglés basico 1 (lectura de documentación y recursos)
+Levantamiento y especificación de requerimientos
+Bases de datos y diseño de bases de datos
+Fundamentos de programación orientada a objetos
+Hardware y conectividad de equipos personales
+Habilidades TIC
+Comunicación profesional efectiva
+Internet de las cosas (IoT)
+Innovación social
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Actualmente me encuentro fortaleciendo mis habilidades mediante la práctica y el desarrollo de proyectos personales, con el objetivo de seguir creciendo como desarrollador.
